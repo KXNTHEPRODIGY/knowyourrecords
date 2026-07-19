@@ -336,8 +336,11 @@ h3 {
   background: radial-gradient(1000px 800px at 50% 30%, #0a1020, #04050a 70%);
   display: grid;
   place-items: center;
-  overflow: hidden;
-  padding: 24px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  /* extra bottom padding reserves space for the fixed nav so it never
+     overlaps the narration / reveal details */
+  padding: 32px 24px 136px;
 }
 .stage-inner {
   width: 100%;

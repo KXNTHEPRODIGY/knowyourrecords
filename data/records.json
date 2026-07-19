@@ -1,12 +1,12 @@
 [
   {
     "id": "messi-goal-record",
-    "label": "MESSI REWRITES HISTORY",
-    "description": "A goal here makes Lionel Messi the all-time leading World Cup goalscorer.",
+    "label": "MESSI EXTENDS HIS REIGN",
+    "description": "A goal stretches Lionel Messi's record as Argentina's all-time leading World Cup goalscorer.",
     "condition": { "type": "playerGoals", "player": "Lionel Messi", "op": ">=", "value": 1 },
-    "stat": { "value": 14, "caption": "CAREER WORLD CUP GOALS" },
+    "stat": { "value": 14, "caption": "ARGENTINA WORLD CUP GOALS" },
     "accent": "argentina",
-    "narrationFallback": "Messi finds the net once more — and the record books belong to him alone."
+    "narrationFallback": "Messi finds the net again — no Argentine has ever scored more at a World Cup!"
   },
   {
     "id": "messi-two-finals-brace",
@@ -38,11 +38,11 @@
   {
     "id": "highest-scoring-final",
     "label": "GOAL AVALANCHE",
-    "description": "Six or more goals would make this the highest-scoring World Cup final in history.",
-    "condition": { "type": "totalGoals", "op": ">=", "value": 6 },
-    "stat": { "value": 6, "caption": "GOALS IN THE FINAL" },
+    "description": "Eight or more goals would top the seven of Brazil 5–2 Sweden in 1958 — the highest-scoring final ever.",
+    "condition": { "type": "totalGoals", "op": ">=", "value": 8 },
+    "stat": { "value": 8, "caption": "GOALS IN THE FINAL" },
     "accent": "neutral",
-    "narrationFallback": "An unthinkable goal glut — the most goals a World Cup final has ever seen."
+    "narrationFallback": "An unthinkable goal glut — the most goals a World Cup final has ever seen!"
   },
   {
     "id": "biggest-final-margin",
@@ -56,11 +56,11 @@
   {
     "id": "final-hat-trick",
     "label": "THE HAT-TRICK HERO",
-    "description": "Any three-goal haul is the first World Cup final hat-trick since Geoff Hurst in 1966.",
+    "description": "Any three-goal haul is only the third hat-trick in World Cup final history — after Geoff Hurst (1966) and Kylian Mbappé (2022).",
     "condition": { "type": "anyScorer", "op": ">=", "value": 3 },
     "stat": { "value": 3, "caption": "GOALS BY ONE PLAYER" },
     "accent": "neutral",
-    "narrationFallback": "A hat-trick in the final — the first since Geoff Hurst lit up Wembley in 1966."
+    "narrationFallback": "A hat-trick in the final — joining Geoff Hurst and Kylian Mbappé in the rarest club in football!"
   },
   {
     "id": "goalless-final",
@@ -79,12 +79,12 @@
   },
   {
     "id": "yamal-youngest-scorer",
-    "label": "THE BOY WONDER",
-    "description": "A Lamine Yamal goal makes him the youngest scorer in World Cup final history.",
+    "label": "SPAIN'S BOY WONDER",
+    "description": "A Lamine Yamal goal would make him Spain's youngest ever World Cup final scorer — Iniesta was 26 when he won it in 2010.",
     "condition": { "type": "playerGoals", "player": "Lamine Yamal", "op": ">=", "value": 1 },
-    "stat": { "value": 18, "caption": "YEARS OLD", "suffix": "" },
+    "stat": { "value": 19, "caption": "YEARS OLD" },
     "accent": "spain",
-    "narrationFallback": "Lamine Yamal — a teenager writing his name into the history books as the youngest ever to score in a final."
+    "narrationFallback": "Lamine Yamal, just nineteen — no Spaniard has ever scored younger on this stage!"
   },
   {
     "id": "both-teams-three",
