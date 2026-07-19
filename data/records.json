@@ -1,0 +1,104 @@
+[
+  {
+    "id": "messi-goal-record",
+    "label": "MESSI REWRITES HISTORY",
+    "description": "A goal here makes Lionel Messi the all-time leading World Cup goalscorer.",
+    "condition": { "type": "playerGoals", "player": "Lionel Messi", "op": ">=", "value": 1 },
+    "stat": { "value": 14, "caption": "CAREER WORLD CUP GOALS" },
+    "accent": "argentina",
+    "narrationFallback": "Messi finds the net once more — and the record books belong to him alone."
+  },
+  {
+    "id": "messi-two-finals-brace",
+    "label": "TWICE THE LEGEND",
+    "description": "Scoring twice would make Messi the only man to net multiple goals in two different World Cup finals.",
+    "condition": { "type": "playerGoals", "player": "Lionel Messi", "op": ">=", "value": 2 },
+    "stat": { "value": 2, "caption": "GOALS IN THIS FINAL" },
+    "accent": "argentina",
+    "narrationFallback": "Two goals on the grandest stage — a feat no player has ever managed across two finals."
+  },
+  {
+    "id": "argentina-defend-title",
+    "label": "BACK-TO-BACK KINGS",
+    "description": "An Argentina win makes them only the third nation ever to successfully defend the World Cup.",
+    "condition": { "type": "winner", "team": "away" },
+    "stat": { "value": 3, "caption": "NATIONS TO EVER DEFEND THE CUP" },
+    "accent": "argentina",
+    "narrationFallback": "Argentina do it again — joining Italy and Brazil as the only nations to defend football's greatest prize."
+  },
+  {
+    "id": "spain-second-star",
+    "label": "A SECOND STAR FOR SPAIN",
+    "description": "Victory hands Spain a second World Cup, sixteen years after their first.",
+    "condition": { "type": "winner", "team": "home" },
+    "stat": { "value": 2, "caption": "WORLD CUP TITLES" },
+    "accent": "spain",
+    "narrationFallback": "Spain are champions of the world once more — a second star sewn onto the shirt."
+  },
+  {
+    "id": "highest-scoring-final",
+    "label": "GOAL AVALANCHE",
+    "description": "Six or more goals would make this the highest-scoring World Cup final in history.",
+    "condition": { "type": "totalGoals", "op": ">=", "value": 6 },
+    "stat": { "value": 6, "caption": "GOALS IN THE FINAL" },
+    "accent": "neutral",
+    "narrationFallback": "An unthinkable goal glut — the most goals a World Cup final has ever seen."
+  },
+  {
+    "id": "biggest-final-margin",
+    "label": "TOTAL ANNIHILATION",
+    "description": "A four-goal margin would be the biggest winning margin in any World Cup final.",
+    "condition": { "type": "margin", "op": ">=", "value": 4 },
+    "stat": { "value": 4, "caption": "GOAL WINNING MARGIN" },
+    "accent": "neutral",
+    "narrationFallback": "Not a contest — a coronation. The most emphatic final the tournament has ever known."
+  },
+  {
+    "id": "final-hat-trick",
+    "label": "THE HAT-TRICK HERO",
+    "description": "Any three-goal haul is the first World Cup final hat-trick since Geoff Hurst in 1966.",
+    "condition": { "type": "anyScorer", "op": ">=", "value": 3 },
+    "stat": { "value": 3, "caption": "GOALS BY ONE PLAYER" },
+    "accent": "neutral",
+    "narrationFallback": "A hat-trick in the final — the first since Geoff Hurst lit up Wembley in 1966."
+  },
+  {
+    "id": "goalless-final",
+    "label": "STALEMATE FOR THE AGES",
+    "description": "A 0-0 draw would be the first goalless World Cup final since 1994.",
+    "condition": {
+      "type": "and",
+      "clauses": [
+        { "type": "draw" },
+        { "type": "totalGoals", "op": "==", "value": 0 }
+      ]
+    },
+    "stat": { "value": 0, "caption": "GOALS AFTER 90 MINUTES" },
+    "accent": "neutral",
+    "narrationFallback": "Nothing separates them — the first scoreless final since Brazil and Italy in 1994."
+  },
+  {
+    "id": "yamal-youngest-scorer",
+    "label": "THE BOY WONDER",
+    "description": "A Lamine Yamal goal makes him the youngest scorer in World Cup final history.",
+    "condition": { "type": "playerGoals", "player": "Lamine Yamal", "op": ">=", "value": 1 },
+    "stat": { "value": 18, "caption": "YEARS OLD", "suffix": "" },
+    "accent": "spain",
+    "narrationFallback": "Lamine Yamal — a teenager writing his name into the history books as the youngest ever to score in a final."
+  },
+  {
+    "id": "both-teams-three",
+    "label": "TWO-WAY THUNDER",
+    "description": "Both teams reaching three goals would be a first in World Cup final history.",
+    "condition": {
+      "type": "and",
+      "clauses": [
+        { "type": "teamScore", "team": "home", "op": ">=", "value": 3 },
+        { "type": "teamScore", "team": "away", "op": ">=", "value": 3 }
+      ]
+    },
+    "stat": { "value": 6, "caption": "GOALS SHARED, END TO END" },
+    "accent": "neutral",
+    "narrationFallback": "Both sides past three — a breathless, end-to-end final unlike any before it."
+  }
+]
